@@ -28,7 +28,7 @@ Sheena is a punk rocker
 C        F       G      C  F G
 Sheena is a punk rocker now
 
-            F
+             F
 Well she's a punk punk a punk rocker
 C
 Punk punk a punk rocker
@@ -67,7 +67,7 @@ Sheena is a punk rocker
 C        F       G      C  F G
 Sheena is a punk rocker now
 
-            F
+             F
 Well she's a punk punk a punk rocker
 C
 Punk punk a punk rocker
@@ -75,13 +75,6 @@ G
 Punk punk a punk rocker
 C
 Punk punk a punk rocker
-
-C        F       G
-Sheena is a punk rocker
-C        F       G
-Sheena is a punk rocker
-C        F       G      C  F G
-Sheena is a punk rocker now
 
 C        F       G
 Sheena is a punk rocker

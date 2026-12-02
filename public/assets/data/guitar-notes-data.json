@@ -8474,9 +8474,9 @@
    "artist-song": "ramones-the-kkk-took-my-baby-away"
  },
  {
-   "artist-sort": "ramones, the",
+   "artist-sort": "ramones",
    "song": "Merry Christmas (I Don't Want To Fight Tonight)",
-   "artist": "The Ramones",
+   "artist": "Ramones",
    "album": "Brain Drain",
    "year": 1989,
    "notes": "",
@@ -8484,7 +8484,7 @@
    "tags": "80s, Christmas",
    "new": "yes",
    "id": 447,
-   "artist-regex": "The Ramones",
+   "artist-regex": "Ramones",
    "the-artist-regex": "Ramones",
    "artist-id": "ramones",
    "img": "ramones.jpg",
@@ -8493,9 +8493,9 @@
    "artist-song": "ramones-merry-christmas-i-dont-want-to-fight-tonight"
  },
  {
-   "artist-sort": "ramones, the",
+   "artist-sort": "ramones",
    "song": "My Brain Is Hanging Upside Down (Bonzo Goes To Bitburg)",
-   "artist": "The Ramones",
+   "artist": "Ramones",
    "album": "Animal Boy",
    "year": 1986,
    "notes": "",
@@ -8503,7 +8503,7 @@
    "tags": "80s, Rock",
    "new": "",
    "id": 448,
-   "artist-regex": "The Ramones",
+   "artist-regex": "Ramones",
    "the-artist-regex": "Ramones",
    "artist-id": "ramones",
    "img": "ramones.jpg",

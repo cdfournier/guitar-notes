@@ -1,4 +1,4 @@
-D    A
+C    A
 Everyone I know is lonely
 A   C
 And God's so far away
@@ -36,7 +36,7 @@ Since the day that I was born
 A
 Fill it up fill it up fill it up
 
-A - A C - C A - A C - A
+A D - A D
 
 A
 Take the space between us
@@ -47,7 +47,7 @@ Take the space between us
 A
 And fill it up fill it up fill it up
 
-A - A C - C A - A C - A - C - D - A
+A D - A D
 
 A
 The fat man in his garden
