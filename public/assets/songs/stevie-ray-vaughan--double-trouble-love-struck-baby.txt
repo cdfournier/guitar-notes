@@ -1,4 +1,4 @@
-E        A
+A
 Well I'm love struck baby I must confess
 A
 Life without you darling is a solid mess
@@ -6,7 +6,7 @@ D
 Thinking bout you baby give me such a thrill
         A
 I gotta have you baby can't get my fill
-E                                      A  E
+E                    E                 A
 I love ya baby and I know just what to do
 
 D
@@ -15,7 +15,7 @@ I still remember and let it be said
 The way you make me feel it take a fool to forget
 D
 I swore a ton of bricks had hit me in the head
-             E
+             E                              A
 And what you do little baby I ain't over it yet
 
 D
@@ -36,9 +36,9 @@ You got me love struck baby
       E                 A
 And I know just what to do
 
-E D
-  Sparks start flying every time we meet
-A
+D
+Sparks start flying every time we meet
+       A
 Let me tell you baby you knock me off my feet
      D
 Your kisses trip me up and they're just doggone sweet
@@ -51,5 +51,5 @@ I'm a love struck baby
 Yeah I'm a love struck baby
            A
 You got me love struck baby
-      E                    D A
+      E                 A
 And I know just what to do
