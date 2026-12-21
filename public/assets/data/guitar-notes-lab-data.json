@@ -551,9 +551,9 @@
    "artist-song": "outfield-your-love"
  },
  {
-   "artist-sort": "patterson, randy lorna",
+   "artist-sort": "patterson, lorna randy",
    "song": "River Of Jordan",
-   "artist": "Randy Lorna Patterson",
+   "artist": "Lorna Randy Patterson",
    "album": "Airplane!",
    "year": 1980,
    "notes": "",
@@ -561,13 +561,13 @@
    "tags": "80s, Folk",
    "new": "",
    "id": 30,
-   "artist-regex": "Randy Lorna Patterson",
-   "the-artist-regex": "Randy Lorna Patterson",
-   "artist-id": "randy-lorna-patterson",
-   "img": "randy-lorna-patterson.jpg",
+   "artist-regex": "Lorna Randy Patterson",
+   "the-artist-regex": "Lorna Randy Patterson",
+   "artist-id": "lorna-randy-patterson",
+   "img": "lorna-randy-patterson.jpg",
    "song-regex": "River Of Jordan",
    "song-id": "river-of-jordan",
-   "artist-song": "randy-lorna-patterson-river-of-jordan"
+   "artist-song": "lorna-randy-patterson-river-of-jordan"
  },
  {
    "artist-sort": "pearl jam",
