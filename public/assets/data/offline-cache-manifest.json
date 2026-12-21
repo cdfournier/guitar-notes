@@ -1,5 +1,5 @@
 {
-  "version": "7149feea0a28",
+  "version": "2f3004f353ce",
   "urls": [
     "/",
     "/assets/data/guitar-notes-data.json",
@@ -928,6 +928,7 @@
     "/assets/songs/vaughan-brothers-telephone-song.txt",
     "/assets/songs/velvet-underground-head-held-high.txt",
     "/assets/songs/velvet-underground-oh-sweet-nuthin.txt",
+    "/assets/songs/velvet-underground-sunday-morning.txt",
     "/assets/songs/velvet-underground-who-loves-the-sun.txt",
     "/assets/songs/violent-femmes-add-it-up.txt",
     "/assets/songs/violent-femmes-blister-in-the-sun.txt",
@@ -2283,6 +2284,7 @@
     "/songs/velvet-underground-head-held-high/",
     "/songs/velvet-underground-oh-sweet-nuthin.html",
     "/songs/velvet-underground-oh-sweet-nuthin/",
+    "/songs/velvet-underground-sunday-morning/",
     "/songs/velvet-underground-who-loves-the-sun.html",
     "/songs/velvet-underground-who-loves-the-sun/",
     "/songs/violent-femmes-add-it-up/",
