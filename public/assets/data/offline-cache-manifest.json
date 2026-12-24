@@ -1,5 +1,5 @@
 {
-  "version": "ffffd8b33baa",
+  "version": "82d0be443b42",
   "urls": [
     "/",
     "/assets/data/guitar-notes-data.json",
@@ -206,6 +206,7 @@
     "/assets/images/soronprfbs.jpg",
     "/assets/images/spacehog.jpg",
     "/assets/images/spencer-davis-group.jpg",
+    "/assets/images/spinal-tap.jpg",
     "/assets/images/squeeze.jpg",
     "/assets/images/stealers-wheel.jpg",
     "/assets/images/steely-dan.jpg",
@@ -837,6 +838,8 @@
     "/assets/songs/soronprfbs-i-love-you-all.txt",
     "/assets/songs/spacehog-in-the-meantime.txt",
     "/assets/songs/spencer-davis-group-im-a-man.txt",
+    "/assets/songs/spinal-tap-the-majesty-of-rock.txt",
+    "/assets/songs/spinal-tap-tonight-im-gonna-rock-you-tonight.txt",
     "/assets/songs/squeeze-hourglass.txt",
     "/assets/songs/stealers-wheel-stuck-in-the-middle-with-you.txt",
     "/assets/songs/steely-dan-black-friday.txt",
@@ -2130,6 +2133,8 @@
     "/songs/spacehog-in-the-meantime/",
     "/songs/spencer-davis-group-im-a-man.html",
     "/songs/spencer-davis-group-im-a-man/",
+    "/songs/spinal-tap-the-majesty-of-rock/",
+    "/songs/spinal-tap-tonight-im-gonna-rock-you-tonight/",
     "/songs/squeeze-hourglass.html",
     "/songs/squeeze-hourglass/",
     "/songs/stealers-wheel-stuck-in-the-middle-with-you.html",
