@@ -1,5 +1,5 @@
 {
-  "version": "82d0be443b42",
+  "version": "7500f1aa5e26",
   "urls": [
     "/",
     "/assets/data/guitar-notes-data.json",
@@ -185,6 +185,7 @@
     "/assets/images/power-station.jpg",
     "/assets/images/preview.jpg",
     "/assets/images/prince.jpg",
+    "/assets/images/pvt.jpg",
     "/assets/images/queen.jpg",
     "/assets/images/radiohead.jpg",
     "/assets/images/ramones.jpg",
@@ -773,6 +774,7 @@
     "/assets/songs/power-station-get-it-on-bang-a-gong.txt",
     "/assets/songs/power-station-some-like-it-hot.txt",
     "/assets/songs/prince-cream.txt",
+    "/assets/songs/pvt-kangaroo.txt",
     "/assets/songs/queen-i-want-to-break-free.txt",
     "/assets/songs/queen-radio-ga-ga.txt",
     "/assets/songs/queen-somebody-to-love.txt",
@@ -2027,6 +2029,7 @@
     "/songs/power-station-some-like-it-hot/",
     "/songs/prince-cream.html",
     "/songs/prince-cream/",
+    "/songs/pvt-kangaroo/",
     "/songs/queen-i-want-to-break-free/",
     "/songs/queen-radio-ga-ga/",
     "/songs/queen-somebody-to-love/",
